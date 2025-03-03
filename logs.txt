@@ -1,0 +1,26 @@
+2025-03-03 11:24:39,855 - INFO - Client ajouté : Lina
+2025-03-03 11:24:46,426 - INFO - Client ajouté : Enzo
+2025-03-03 11:27:20,731 - INFO - Client ajouté : Evan
+2025-03-03 11:27:29,671 - INFO - Client ajouté : Anis
+2025-03-03 11:36:10,091 - INFO - Client ajouté : Frank
+2025-03-03 11:36:10,100 - INFO - Client ajouté : David
+2025-03-03 11:36:10,109 - INFO - Client ajouté : Eve
+2025-03-03 11:36:10,117 - INFO - Client supprimé avec ID : 1
+2025-03-03 11:36:10,119 - WARNING - Fichier clients.txt introuvable. Création d'une nouvelle liste.
+2025-03-03 11:36:10,121 - INFO - Client ajouté : Charlie
+2025-03-03 11:36:10,130 - WARNING - Fichier clients.txt introuvable. Création d'une nouvelle liste.
+2025-03-03 11:36:10,132 - INFO - Client ajouté : Alice
+2025-03-03 11:36:10,141 - WARNING - Fichier clients.txt introuvable. Création d'une nouvelle liste.
+2025-03-03 11:36:10,141 - INFO - Client ajouté : Bob
+2025-03-03 11:36:10,150 - INFO - Client supprimé : Bob
+2025-03-03 11:38:18,705 - INFO - Client ajouté : Frank
+2025-03-03 11:38:18,719 - INFO - Client ajouté : David
+2025-03-03 11:38:18,732 - INFO - Client ajouté : Eve
+2025-03-03 11:38:18,739 - INFO - Client supprimé avec ID : 1
+2025-03-03 11:38:18,741 - WARNING - Fichier clients.txt introuvable. Création d'une nouvelle liste.
+2025-03-03 11:38:18,742 - INFO - Client ajouté : Charlie
+2025-03-03 11:38:18,745 - WARNING - Fichier clients.txt introuvable. Création d'une nouvelle liste.
+2025-03-03 11:38:18,745 - INFO - Client ajouté : Alice
+2025-03-03 11:38:18,747 - WARNING - Fichier clients.txt introuvable. Création d'une nouvelle liste.
+2025-03-03 11:38:18,748 - INFO - Client ajouté : Bob
+2025-03-03 11:38:18,750 - INFO - Client supprimé : Bob
