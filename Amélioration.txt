@@ -1,0 +1,32 @@
+1. Séparation des responsabilités
+
+    Création de client_manager.py pour gérer les clients avec un fichier texte.
+    Création de client_db.py pour gérer les clients avec une base SQLite.
+    Modification de legacy_app.py pour permettre le choix entre fichier ou base de données.
+
+2. Amélioration de la gestion des fichiers et bases
+
+    Utilisation de with open() pour gérer automatiquement les fichiers.
+    Passage de la gestion SQLite avec sqlite3 au lieu d’un simple fichier texte.
+    Ajout de la méthode close_connection() dans ClientDB pour éviter les problèmes de verrouillage.
+
+3. Ajout d'un système de logs
+
+    Utilisation de logging pour enregistrer les actions des utilisateurs :
+      - Ajout et suppression des clients.
+      - Erreurs et avertissements.
+    Création d'un fichier logs.txt pour stocker l'historique.
+
+4. Ajout des tests unitaires
+
+    Création du fichier test_client.py utilisant unittest.
+    Tests pour :
+       - ClientManager (gestion des fichiers).
+       - ClientDB (gestion SQLite).
+    Correction des erreurs PermissionError en fermant la base proprement après chaque test.
+
+5. Ajout d’un menu amélioré
+
+    Ajout d'une option pour afficher l’historique des logs.
+    Séparation de l’interface utilisateur et de la logique métier.
+    Possibilité de choisir entre SQLite et fichiers TXT.
